@@ -1,6 +1,6 @@
 """
 title: Deep Research
-author: Faelin Landy
+author: Harsh Vardhan Bhanot, Faelin Landy
 version: 3.18.0
 license: MIT
 summary: Prepare a detailed report on your chosen subject
